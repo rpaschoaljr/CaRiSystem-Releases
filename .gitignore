@@ -1,0 +1,17 @@
+# Bloquear chaves, segredos, ambientes e qualquer código-fonte
+*.key
+*.pem
+*.pass
+*.sig.key
+.env
+.env.*
+*.rs
+*.ts
+*.js
+*.mjs
+*.sql
+*.toml
+src/
+target/
+node_modules/
+dist/
